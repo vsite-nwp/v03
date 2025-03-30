@@ -19,7 +19,7 @@ protected:
 	bool on_init_dialog() override
 	{
 		set_int(IDC_EDIT1, point.x);
-		set_int(IDC_EDIT1, point.y);
+		set_int(IDC_EDIT2, point.y);
 
 		return true;
 	}
@@ -30,7 +30,7 @@ protected:
 		try
 		{
 			point.x = get_int(IDC_EDIT1);
-			point.y = get_int(IDC_EDIT1);
+			point.y = get_int(IDC_EDIT2);
 		}
 		catch(std::runtime_error& err)
 		{
