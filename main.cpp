@@ -23,6 +23,7 @@ protected:
 		try {
 			p.x = get_int(IDC_EDIT1);
 			p.y = get_int(IDC_EDIT2);
+			return true;
 
 		}
 		catch (...)
